@@ -1,0 +1,23 @@
+# Build outputs & Gradle
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+
+# Local environment & machine-specific paths (NEVER commit)
+local.properties
+.antigravity/
+conversations/
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+
+# Signing keys & keystores (NEVER commit)
+*.jks
+*.keystore
+
+# Bundled third-party offline Vosk speech model (fetched via scripts/download-model.sh)
+app/src/main/assets/model-en-us/
