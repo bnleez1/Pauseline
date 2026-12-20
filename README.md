@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/screenshots/app-icon.png" alt="VoicePrompt Android App Icon" width="128" />
+</p>
+
 # VoicePrompt — Offline Voice-Tracking Android Teleprompter
 
 **VoicePrompt** is a native, 100% offline Android teleprompter built with Kotlin, Jetpack Compose, and on-device Vosk streaming speech recognition. It scrolls smoothly to follow your natural speaking pace, **pauses immediately when you pause**, **holds your place when you go off-script**, and **locks back on automatically** when you return to the script.
