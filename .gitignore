@@ -1,5 +1,6 @@
 # Build outputs & Gradle
 .gradle/
+.kotlin/
 build/
 app/build/
 captures/
