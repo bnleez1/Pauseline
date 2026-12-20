@@ -1,4 +1,4 @@
-# Contributing to VoicePrompt
+# Contributing to Pauseline
 
 Contributions, bug reports, and feature ideas are welcome!
 

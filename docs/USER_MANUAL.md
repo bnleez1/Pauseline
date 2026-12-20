@@ -1,16 +1,16 @@
-# VoicePrompt User Manual
+# Pauseline User Manual
 
-Welcome to **VoicePrompt**, an offline, voice-tracking Android teleprompter that moves with your natural speaking cadence, pauses when you pause, and holds your place when you go off-script.
+Welcome to **Pauseline**, an offline, voice-tracking Android teleprompter that moves with your natural speaking cadence, pauses when you pause, and holds your place when you go off-script.
 
-> **In-App Access:** You can read this guide offline anytime inside VoicePrompt by tapping the **`?` (Help)** icon in the Library top bar, or by tapping **Open User Manual & Privacy Info** inside the Prompter Settings sheet.
+> **In-App Access:** You can read this guide offline anytime inside Pauseline by tapping the **`?` (Help)** icon in the Library top bar, or by tapping **Open User Manual & Privacy Info** inside the Prompter Settings sheet.
 
 ---
 
 ## 1. Quick Start
 
-1. Open **VoicePrompt** on your Android device.
-2. Tap **Prompt** on the built-in **"Welcome to VoicePrompt (Test Script)"** (or create/import your own script).
-3. On your first launch, VoicePrompt unpacks its bundled offline English voice model (~2 seconds). No internet connection is required.
+1. Open **Pauseline** on your Android device.
+2. Tap **Prompt** on the built-in **"Welcome to Pauseline (Test Script)"** (or create/import your own script).
+3. On your first launch, Pauseline unpacks its bundled offline English voice model (~2 seconds). No internet connection is required.
 4. Tap the green **Microphone** button at the bottom and allow Microphone access when prompted.
 5. Start reading aloud — the script smoothly scrolls to keep your active word aligned with the eye-line reading guide.
 
@@ -18,7 +18,7 @@ Welcome to **VoicePrompt**, an offline, voice-tracking Android teleprompter that
 
 ## 2. How VoiceTrack Works
 
-VoicePrompt listens continuously on-device and aligns your spoken words to your script using a sliding-window fuzzy matcher. Watch the **Status Pill** at the top of the screen:
+Pauseline listens continuously on-device and aligns your spoken words to your script using a sliding-window fuzzy matcher. Watch the **Status Pill** at the top of the screen:
 
 | Status Pill | Color | Meaning |
 | :--- | :--- | :--- |
@@ -61,7 +61,7 @@ When you finish improvising, simply read **2–3 consecutive words** from the sc
    - Microsoft Word (`.docx`)
    - PDF (`.pdf`)
 
-Imported scripts are saved locally and can be edited freely inside VoicePrompt.
+Imported scripts are saved locally and can be edited freely inside Pauseline.
 
 ---
 
@@ -85,7 +85,7 @@ Prefer a classic fixed-speed prompter? Tap **Timer** in the bottom-left mode swi
 
 ## 7. Privacy & Offline Guarantee
 
-- **100% Offline:** VoicePrompt does not request Android's `INTERNET` permission. All speech recognition runs locally on your device.
+- **100% Offline:** Pauseline does not request Android's `INTERNET` permission. All speech recognition runs locally on your device.
 - **No Audio Saved:** Microphone audio is processed transiently in memory and never written to disk.
 - **Local Scripts Only:** All scripts and settings stay strictly on your device.
 

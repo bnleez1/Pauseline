@@ -1,23 +1,23 @@
 <p align="center">
-  <img src="docs/screenshots/app-icon.png" alt="VoicePrompt Android App Icon" width="128" />
+  <img src="docs/screenshots/app-icon.png" alt="Pauseline Android App Icon" width="128" />
 </p>
 
-# VoicePrompt — Offline Voice-Tracking Android Teleprompter
+# Pauseline — Offline Voice-Tracking Android Teleprompter
 
-**VoicePrompt** is a native, 100% offline Android teleprompter built with Kotlin, Jetpack Compose, and on-device Vosk streaming speech recognition. It scrolls smoothly to follow your natural speaking pace, **pauses immediately when you pause**, **holds your place when you go off-script**, and **locks back on automatically** when you return to the script.
+**Pauseline** is a native, 100% offline Android teleprompter built with Kotlin, Jetpack Compose, and on-device Vosk streaming speech recognition. It scrolls smoothly to follow your natural speaking pace, **pauses immediately when you pause**, **holds your place when you go off-script**, and **locks back on automatically** when you return to the script.
 
-> **Privacy First:** VoicePrompt does **not** request Android's `INTERNET` permission, collects zero telemetry, and processes all speech transiently in memory on-device. See [PRIVACY.md](PRIVACY.md).
+> **Privacy First:** Pauseline does **not** request Android's `INTERNET` permission, collects zero telemetry, and processes all speech transiently in memory on-device. See [PRIVACY.md](PRIVACY.md).
 
 ---
 
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/library.png" alt="VoicePrompt Script Library" width="260" />
+  <img src="docs/screenshots/library.png" alt="Pauseline Script Library" width="260" />
   &nbsp;&nbsp;
-  <img src="docs/screenshots/prompter.png" alt="VoicePrompt VoiceTrack Teleprompter" width="260" />
+  <img src="docs/screenshots/prompter.png" alt="Pauseline VoiceTrack Teleprompter" width="260" />
   &nbsp;&nbsp;
-  <img src="docs/screenshots/manual.png" alt="VoicePrompt In-App User Manual" width="260" />
+  <img src="docs/screenshots/manual.png" alt="Pauseline In-App User Manual" width="260" />
 </p>
 
 ---
@@ -50,8 +50,8 @@ Read the complete guide in **[docs/USER_MANUAL.md](docs/USER_MANUAL.md)** (also 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/bnleez1/VoicePrompt.git
-cd VoicePrompt
+git clone https://github.com/bnleez1/Pauseline.git
+cd Pauseline
 
 # 2. Download the offline English Vosk model (~40 MB, Apache-2.0)
 chmod +x scripts/download-model.sh
@@ -76,4 +76,4 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 ### Trademark & Non-Affiliation Disclaimer
 
-*VoicePrompt is an independent open-source project. It is not affiliated with, endorsed by, sponsored by, or officially connected with Belleau Technologies LLC, PromptSmart, PromptSmart+, or any other commercial teleprompter vendor. All trademarks are the property of their respective owners.*
+*Pauseline is an independent open-source project. It is not affiliated with, endorsed by, sponsored by, or officially connected with Belleau Technologies LLC, PromptSmart, PromptSmart+, or any other commercial teleprompter vendor. All trademarks are the property of their respective owners.*

@@ -1,6 +1,6 @@
 # Third-Party Open-Source Licenses
 
-VoicePrompt incorporates or relies on the following open-source libraries and models. We gratefully acknowledge their authors and maintainers.
+Pauseline incorporates or relies on the following open-source libraries and models. We gratefully acknowledge their authors and maintainers.
 
 | Component | License | Source / Attribution |
 | :--- | :--- | :--- |

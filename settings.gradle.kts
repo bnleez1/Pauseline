@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "VoicePrompt"
+rootProject.name = "Pauseline"
 include(":app")

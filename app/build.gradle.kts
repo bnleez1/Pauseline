@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.voiceprompt.teleprompter"
+    namespace = "com.pauseline.teleprompter"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.voiceprompt.teleprompter"
+        applicationId = "com.pauseline.teleprompter"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
