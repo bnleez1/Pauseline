@@ -33,9 +33,10 @@
 
 ---
 
-## User Manual
+## User Manual & Installation Guide
 
-Read the complete guide in **[docs/USER_MANUAL.md](docs/USER_MANUAL.md)** (also built directly into the app).
+- **New to installing Android APKs?** Follow the step-by-step beginner's installation guide in **[docs/USER_MANUAL.md](docs/USER_MANUAL.md#0-installing-pauseline-on-android-beginners-guide)** (includes instructions for direct phone installation, Samsung Auto Blocker, and USB/ADB).
+- **Full User Manual:** Read **[docs/USER_MANUAL.md](docs/USER_MANUAL.md)** (also built directly into the app).
 
 ---
 

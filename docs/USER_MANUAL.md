@@ -6,6 +6,36 @@ Welcome to **Pauseline**, an offline, voice-tracking Android teleprompter that m
 
 ---
 
+## 0. Installing Pauseline on Android (Beginner's Guide)
+
+Because Pauseline is a free, open-source app distributed outside the Google Play Store, Android requires a quick one-time setting before you can install the `.apk` file.
+
+### Method A: Install Directly on Your Phone (Easiest — No Computer Needed)
+
+1. **Get the APK file:** Download the latest `Pauseline.apk` from the repository's **Releases** page (or copy the built `app-debug.apk` onto your phone via Google Drive or USB).
+2. **Samsung Galaxy users (One UI 6+ only):**
+   - Open **Settings → Security and privacy → Auto Blocker**.
+   - Temporarily toggle **Auto Blocker** **OFF** (enter your PIN/fingerprint). *Auto Blocker blocks all non-Play-Store installs by default.*
+3. **Open the APK:** Open your phone's **Files** / **My Files** app, go to **Downloads**, and tap the `Pauseline.apk` file.
+4. **Allow installing from your browser/Files app:** If Android shows a security prompt (*"For your security, your phone currently isn't allowed to install unknown apps from this source"*), tap **Settings**, toggle **Allow from this source** **ON**, then tap **Back**.
+5. **Tap Install:** Tap **Install** and wait a few seconds. When finished, tap **Open** (or find the **Pauseline** icon in your app drawer).
+6. **Re-enable protections (optional):** Samsung users can turn **Auto Blocker** back **ON** once installation finishes — Pauseline will continue to work normally.
+
+### Method B: Install from a Computer via USB (ADB)
+
+If you built Pauseline from source on a computer (Linux, macOS, or Windows):
+
+1. On your Android phone, open **Settings → About phone → Software information** and tap **Build number** **7 times** to unlock **Developer options**.
+2. *(Samsung One UI 6+ only)* Turn **Settings → Security and privacy → Auto Blocker** **OFF** so USB Debugging is not grayed out.
+3. Open **Settings → Developer options** and turn **USB debugging** **ON**.
+4. Connect your phone to your computer with a USB cable and tap **Allow** on the *"Allow USB debugging?"* popup on your phone.
+5. On your computer, run:
+   ```bash
+   adb install -r app/build/outputs/apk/debug/app-debug.apk
+   ```
+
+---
+
 ## 1. Quick Start
 
 1. Open **Pauseline** on your Android device.

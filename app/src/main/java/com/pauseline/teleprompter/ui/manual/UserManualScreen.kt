@@ -20,6 +20,7 @@ import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.FileOpen
 import androidx.compose.material.icons.filled.Flip
 import androidx.compose.material.icons.filled.Gavel
+import androidx.compose.material.icons.filled.InstallMobile
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.PlayArrow
@@ -115,7 +116,16 @@ private val MANUAL_SECTIONS = listOf(
         )
     ),
     ManualSection(
-        title = "8. Open-Source Licenses & Legal Notice",
+        title = "8. Installing & Updating on Android",
+        icon = Icons.Default.InstallMobile,
+        bullets = listOf(
+            "Direct APK Install: Download the Pauseline APK on your phone, open it from your Files/Downloads app, allow 'Install unknown apps' when prompted, and tap Install.",
+            "Samsung Galaxy (One UI 6+): Temporarily turn off Settings → Security and privacy → Auto Blocker before installing or enabling USB debugging, then turn it back on afterward.",
+            "Updating: Installing a newer Pauseline APK over an existing one preserves all your saved scripts and display settings."
+        )
+    ),
+    ManualSection(
+        title = "9. Open-Source Licenses & Legal Notice",
         icon = Icons.Default.Gavel,
         bullets = listOf(
             "License: Pauseline is open-source software released under the MIT License, provided \"AS IS\" without warranty of any kind.",
