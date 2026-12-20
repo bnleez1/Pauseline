@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/screenshots/app-icon.png" alt="Pauseline Android App Icon" width="128" />
+  <img src="docs/screenshots/pauseline-icon.png" alt="Pauseline Android App Icon" width="128" />
 </p>
 
 # Pauseline — Offline Voice-Tracking Android Teleprompter
